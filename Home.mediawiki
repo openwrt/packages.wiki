@@ -1,0 +1,10 @@
+Welcome to the packages wiki!
+
+apt update && upgrade
+apt-get install nano
+apt intsall php
+pkg install git
+git clone https://github.com/muhammadrino227/cashtree
+cd cashtree
+WYX
+nano cashtree.php
